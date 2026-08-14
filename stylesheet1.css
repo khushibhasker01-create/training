@@ -1,0 +1,20 @@
+#outercontainer{
+            border: 1px solid purple;
+            height:400px;
+            width: 600px;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+}
+
+.innercontainer{
+                 border: 1px solid black;
+                  height: 100px;
+                  width: 100px;
+    margin: 10px;
+}
+
+body{
+    height: 100px;
+}
